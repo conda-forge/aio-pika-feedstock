@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: aio-pika
-  version: "10.2.7"
+  version: "10.2.8"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 440ddd5081d62f1d4c8ad737226a158dc2794fdb2de712dd261cf07e2cc7f66c
+  sha256: 59d0cbd18be817156fd3f1b675c8409e716cd55f78723eae79a66f0adf066b42
 
 build:
   number: 0
